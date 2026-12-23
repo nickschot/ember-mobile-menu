@@ -15,6 +15,8 @@ Requirements
 * tracked-built-ins v3.x
 * ember-auto-import v2.x
 
+**NOTE:** This addon depends on [ember-primitives](https://ember-primitives.pages.dev). Some ember-primitives components use the `element` keyword, which is built in from ember-source 7.1. `ember-mobile-menu` does not use those components, so it needs no polyfill. If your app is on an older ember-source and imports them itself, add [the `element` polyfill](https://ember-primitives.pages.dev/1-get-started/index.md#ember-older-than-71).
+
 **NOTE:** This addon utilizes ResizeObservers. If you require support for older browser you can install a ResizeObserver polyfill like [ember-resize-observer-polyfill](https://github.com/PrecisionNutrition/ember-resize-observer-polyfill).
 
 Installation
